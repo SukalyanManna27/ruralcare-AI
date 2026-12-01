@@ -1,0 +1,32 @@
+// Single source of truth for enum values used by models, validators and services.
+
+const ROLES = { PATIENT: 'PATIENT', HEALTH_WORKER: 'HEALTH_WORKER', DOCTOR: 'DOCTOR', ADMIN: 'ADMIN' };
+
+const PRIORITIES = ['NORMAL', 'MODERATE', 'HIGH', 'URGENT'];
+
+const FACILITY_TYPES = ['SUB_CENTRE', 'PHC', 'RURAL_HOSPITAL', 'DISTRICT_HOSPITAL'];
+
+const CONSULTATION_STATUSES = ['DRAFT', 'WAITING', 'COMPLETED'];
+const DOCTOR_DECISIONS = ['LOCAL_TREATMENT', 'REFERRED'];
+
+const REFERRAL_STATUSES = ['CREATED', 'ACCEPTED', 'SCHEDULED', 'COMPLETED', 'CANCELLED'];
+const APPOINTMENT_STATUSES = ['BOOKED', 'COMPLETED', 'CANCELLED', 'MISSED'];
+const APPOINTMENT_TYPES = ['CONSULTATION', 'REFERRAL', 'FOLLOW_UP'];
+// OVERDUE is never stored. It is calculated from PENDING + a past due date.
+const FOLLOWUP_STATUSES = ['PENDING', 'COMPLETED', 'MISSED', 'OVERDUE'];
+
+const AI_DISCLAIMER =
+  'AI-generated decision support. Final clinical assessment must be made by a qualified healthcare professional.';
+
+module.exports = {
+  ROLES,
+  PRIORITIES,
+  FACILITY_TYPES,
+  CONSULTATION_STATUSES,
+  DOCTOR_DECISIONS,
+  REFERRAL_STATUSES,
+  APPOINTMENT_STATUSES,
+  APPOINTMENT_TYPES,
+  FOLLOWUP_STATUSES,
+  AI_DISCLAIMER,
+};
