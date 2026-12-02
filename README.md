@@ -9,6 +9,20 @@ ruralcare-ai/
 └── client/   React + Vite + Tailwind
 ```
 
+
+## Features
+- **Four roles** with separate dashboards: patient, health worker, doctor, admin (role-based access, JWT login)
+- **Patient records**: registration, search, medical history, allergies, medications, vitals
+- **Consultation workflow**: health worker records symptoms and vitals, reviews AI output, sends to a doctor; the doctor decides
+- **AI decision support** (Anthropic Claude, backend only): assessment with a suggested priority, doctor-facing history summary, and voice/text symptom extraction in English, Hindi and Bengali. Every AI result is validated and shows a disclaimer; nothing AI-generated is saved as a diagnosis or prescription
+- **Referrals** between facilities (Created, Accepted, Scheduled, Completed, Cancelled), using real facility and department data
+- **Appointments** with server-calculated free slots and double-booking protection
+- **Follow-ups** with today / overdue / upcoming views calculated by date logic
+- **Admin analytics**, facility monitoring and an audit log
+
+## Tech stack
+React, Vite, Tailwind CSS, React Router, Axios, React Hook Form, Recharts, Node.js, Express 5, MongoDB, Mongoose, JWT, bcrypt, Zod.
+
 ## 1. Requirements
 - Node.js 20 or newer
 - A MongoDB database (required, there is no fake data layer):
